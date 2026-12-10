@@ -1,15 +1,136 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10091d"><title>Ngbon Rokfarm</title><style>
-:root{--bg:#090611;--panel:#171021;--line:#49345f;--purple:#a34cff;--text:#f5efff;--muted:#b4a4c5}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 70% 0,#291044,transparent 38%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,sans-serif}.hidden{display:none!important}button,input{font:inherit}.wrap{min-height:100vh;display:grid;place-items:center;padding:18px}.auth{width:min(100%,430px);background:linear-gradient(145deg,#1b1229,#100b19);border:1px solid #543277;border-radius:23px;padding:24px;box-shadow:0 22px 80px #0008}.brand{text-align:center;margin-bottom:22px}.logo{margin:0 auto 10px;width:58px;height:58px;border-radius:18px;background:linear-gradient(145deg,#ce91ff,#711bd4);display:grid;place-items:center;font-size:30px}.brand h1{font-size:23px;margin:0}.brand p{margin:2px;color:#c49bed;font-size:10px;letter-spacing:2px}.tabs{display:grid;grid-template-columns:1fr 1fr;background:#0d0915;border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:20px}.tabs button{border:0;border-radius:9px;padding:10px;color:var(--muted);background:transparent}.tabs button.active,.btn{background:linear-gradient(100deg,#a345ff,#6d20c9);color:white}.field{margin:13px 0}.field label{display:block;font-size:13px;margin-bottom:6px;color:#d8c8e8}.field input{width:100%;border:1px solid var(--line);background:#0d0915;color:white;border-radius:11px;padding:13px}.btn{width:100%;border:0;border-radius:11px;padding:13px;font-weight:700;margin-top:10px}.hint,.notice{font-size:12px;color:var(--muted);margin-top:14px}.notice{background:#2b1c3d;border:1px solid #604080;border-radius:11px;padding:11px;color:#d8c4ef}.error{color:#ff9caa;font-size:12px;min-height:18px;margin-top:8px}.app{max-width:1000px;margin:auto;padding:20px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.top b{font-size:20px}.logout{border:1px solid #644184;background:#211431;color:white;border-radius:10px;padding:9px 12px}.hero,.card{background:#171021;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}.hero{background:linear-gradient(110deg,#291044,#171021);border-color:#63378b}.hero h2{font-size:28px;margin:5px 0}.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card b{display:block;font-size:22px}@media(max-width:550px){.stats{grid-template-columns:1fr 1fr}.auth{padding:20px}.app{padding:14px}}
-</style></head><body>
-<div class="wrap" id="authView"><main class="auth"><div class="brand"><div class="logo">♛</div><h1>Ngbon Rokfarm</h1><p>ROK FARM MANAGEMENT</p></div>
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10091d"><title>Ngbon Rokfarm</title>
+<style>
+:root{--bg:#090611;--panel:#171021;--line:#49345f;--purple:#a34cff;--text:#f5efff;--muted:#b4a4c5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 70% 0,#291044,transparent 38%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,sans-serif}
+.hidden{display:none!important}button,input{font:inherit}.wrap{min-height:100vh;display:grid;place-items:center;padding:18px}
+.auth{width:min(100%,430px);background:linear-gradient(145deg,#1b1229,#100b19);border:1px solid #543277;border-radius:23px;padding:24px;box-shadow:0 22px 80px #0008}
+.brand{text-align:center;margin-bottom:22px}.logo{margin:0 auto 10px;width:58px;height:58px;border-radius:18px;background:linear-gradient(145deg,#ce91ff,#711bd4);display:grid;place-items:center;font-size:30px}
+.brand h1{font-size:23px;margin:0}.brand p{margin:2px;color:#c49bed;font-size:10px;letter-spacing:2px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:#0d0915;border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:20px}
+.tabs button{border:0;border-radius:9px;padding:10px;color:var(--muted);background:transparent}.tabs button.active,.btn{background:linear-gradient(100deg,#a345ff,#6d20c9);color:white}
+.field{margin:13px 0}.field label{display:block;font-size:13px;margin-bottom:6px;color:#d8c8e8}
+.field input{width:100%;border:1px solid var(--line);background:#0d0915;color:white;border-radius:11px;padding:13px}
+.btn{width:100%;border:0;border-radius:11px;padding:13px;font-weight:700;margin-top:10px}.hint,.notice{font-size:12px;color:var(--muted);margin-top:14px}
+.notice{background:#2b1c3d;border:1px solid #604080;border-radius:11px;padding:11px;color:#d8c4ef}.error{color:#ff9caa;font-size:12px;min-height:18px;margin-top:8px}
+.app{max-width:1000px;margin:auto;padding:20px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.top b{font-size:20px}
+.logout{border:1px solid #644184;background:#211431;color:white;border-radius:10px;padding:9px 12px}
+.hero,.card{background:#171021;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+.hero{background:linear-gradient(110deg,#291044,#171021);border-color:#63378b}.hero h2{font-size:28px;margin:5px 0}.muted{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card b{display:block;font-size:22px}
+@media(max-width:550px){.stats{grid-template-columns:1fr 1fr}.auth{padding:20px}.app{padding:14px}}
+</style>
+</head>
+<body>
+<div class="wrap" id="authView"><main class="auth">
+<div class="brand"><div class="logo">♛</div><h1>Ngbon Rokfarm</h1><p>ROK FARM MANAGEMENT</p></div>
 <div class="tabs"><button id="loginTab" class="active" type="button">Đăng nhập</button><button id="registerTab" type="button">Đăng ký</button></div>
-<form id="authForm"><div class="field hidden" id="nameField"><label for="displayName">Tên hiển thị</label><input id="displayName" placeholder="Tên của bạn" autocomplete="nickname"></div>
+<form id="authForm">
+<div class="field hidden" id="nameField"><label for="displayName">Tên hiển thị</label><input id="displayName" placeholder="Tên của bạn" autocomplete="nickname"></div>
 <div class="field"><label for="email">Email</label><input id="email" type="email" placeholder="name@example.com" autocomplete="email" required></div>
-<div class="field"><label for="password">Mật khẩu</label><input id="password" type="password" placeholder="Tối thiểu 6 ký tự" minlength="6" required></div>
-<div class="field hidden" id="confirmField"><label for="confirm">Nhập lại mật khẩu</label><input id="confirm" type="password" placeholder="Nhập lại mật khẩu"></div>
-<button class="btn" id="submitBtn" type="submit">Đăng nhập</button><div class="error" id="error" role="status"></div></form>
-<div class="notice">Bản demo giao diện: đăng nhập/đăng ký chỉ mô phỏng trên trình duyệt này. Chưa có máy chủ xác thực; không nhập mật khẩu thật.</div><div class="hint">Ngbon Rokfarm · Prototype đăng nhập 0.2</div></main></div>
-<div class="app hidden" id="dashboard"><div class="top"><b>♛ Ngbon Rokfarm</b><button class="logout" id="logout">Đăng xuất</button></div><section class="hero"><div class="muted">BẢNG ĐIỀU KHIỂN</div><h2>Chào mừng, <span id="welcomeName">bạn</span>!</h2><div class="muted">Đây là trang tổng quan thử nghiệm.</div></section><div class="stats"><div class="card">💎 Gem ghi nhận<b>0</b><span class="muted">Chưa có dữ liệu</span></div><div class="card">🌾 RSS ghi nhận<b>0</b><span class="muted">Chưa có dữ liệu</span></div><div class="card">♟ Tài khoản ROK<b>0</b><span class="muted">Chưa kết nối</span></div></div><div class="notice">Đăng nhập demo thành công. Dữ liệu không đồng bộ giữa các thiết bị. Muốn có tài khoản thật cần backend, cơ sở dữ liệu và xác thực an toàn.</div></div>
+<div class="field"><label for="password">Mật khẩu</label><input id="password" type="password" placeholder="Tối thiểu 8 ký tự" minlength="8" autocomplete="current-password" required></div>
+<div class="field hidden" id="confirmField"><label for="confirm">Nhập lại mật khẩu</label><input id="confirm" type="password" placeholder="Nhập lại mật khẩu" autocomplete="new-password"></div>
+<button class="btn" id="submitBtn" type="submit">Đăng nhập</button><div class="error" id="error" role="status" aria-live="polite"></div>
+</form>
+<div class="notice" id="notice">Đăng nhập và đăng ký được xử lý bởi Supabase Auth. Không dùng chung mật khẩu với tài khoản khác.</div>
+<div class="hint">Ngbon Rokfarm · Cloud Auth 1.0</div>
+</main></div>
+<div class="app hidden" id="dashboard">
+<div class="top"><b>♛ Ngbon Rokfarm</b><button class="logout" id="logout">Đăng xuất</button></div>
+<section class="hero"><div class="muted">BẢNG ĐIỀU KHIỂN</div><h2>Chào mừng, <span id="welcomeName">bạn</span>!</h2><div class="muted" id="userEmail"></div></section>
+<div class="stats">
+<div class="card">💎 Gem ghi nhận<b>0</b><span class="muted">Chưa có dữ liệu</span></div>
+<div class="card">🌾 RSS ghi nhận<b>0</b><span class="muted">Chưa có dữ liệu</span></div>
+<div class="card">♟ Tài khoản ROK<b>0</b><span class="muted">Chưa kết nối</span></div>
+</div>
+<div class="notice">Bạn đã đăng nhập bằng Supabase. Bảng thống kê hiện vẫn là dữ liệu mẫu; chưa lưu thông tin tài khoản game hoặc chạy bot.</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-const $=id=>document.getElementById(id);let mode='login';function setMode(m){mode=m;$('loginTab').classList.toggle('active',m==='login');$('registerTab').classList.toggle('active',m==='register');$('nameField').classList.toggle('hidden',m!=='register');$('confirmField').classList.toggle('hidden',m!=='register');$('submitBtn').textContent=m==='login'?'Đăng nhập':'Tạo tài khoản demo';$('error').textContent=''}$('loginTab').onclick=()=>setMode('login');$('registerTab').onclick=()=>setMode('register');function enter(n){$('authView').classList.add('hidden');$('dashboard').classList.remove('hidden');$('welcomeName').textContent=n||'bạn'}$('authForm').onsubmit=e=>{e.preventDefault();let p=$('password').value;if(p.length<6){$('error').textContent='Mật khẩu cần tối thiểu 6 ký tự.';return}if(mode==='register'){if(!$('displayName').value.trim()){ $('error').textContent='Hãy nhập tên hiển thị.';return}if(p!==$('confirm').value){$('error').textContent='Mật khẩu nhập lại chưa khớp.';return}enter($('displayName').value.trim())}else enter($('email').value.split('@')[0])};$('logout').onclick=()=>{$('dashboard').classList.add('hidden');$('authView').classList.remove('hidden');$('authForm').reset();setMode('login')};
-</script></body></html>
+const SUPABASE_URL = "https://yliiuxbibsnifcrdntbv.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable__cVYfI2nMxk7aLHCOigmdg_Ydy9Qok1";
+const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+const $ = id => document.getElementById(id);
+let mode = "login", busy = false;
+
+function setMode(m) {
+  mode = m;
+  $("loginTab").classList.toggle("active", m === "login");
+  $("registerTab").classList.toggle("active", m === "register");
+  $("nameField").classList.toggle("hidden", m !== "register");
+  $("confirmField").classList.toggle("hidden", m !== "register");
+  $("submitBtn").textContent = m === "login" ? "Đăng nhập" : "Tạo tài khoản";
+  $("password").autocomplete = m === "login" ? "current-password" : "new-password";
+  $("error").textContent = "";
+  $("notice").textContent = "Tài khoản được xác thực qua Supabase. Không dùng mật khẩu đang dùng ở dịch vụ khác.";
+}
+function showUser(user) {
+  if (!user) {
+    $("dashboard").classList.add("hidden");
+    $("authView").classList.remove("hidden");
+    return;
+  }
+  const displayName = user.user_metadata?.display_name || user.email?.split("@")[0] || "bạn";
+  $("welcomeName").textContent = displayName;
+  $("userEmail").textContent = user.email || "";
+  $("authView").classList.add("hidden");
+  $("dashboard").classList.remove("hidden");
+}
+$("loginTab").onclick = () => setMode("login");
+$("registerTab").onclick = () => setMode("register");
+
+$("authForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  if (busy) return;
+  const email = $("email").value.trim();
+  const password = $("password").value;
+  const displayName = $("displayName").value.trim();
+  $("error").textContent = "";
+  if (password.length < 8) { $("error").textContent = "Mật khẩu cần tối thiểu 8 ký tự."; return; }
+  if (mode === "register") {
+    if (!displayName) { $("error").textContent = "Hãy nhập tên hiển thị."; return; }
+    if (password !== $("confirm").value) { $("error").textContent = "Mật khẩu nhập lại chưa khớp."; return; }
+  }
+  busy = true; $("submitBtn").disabled = true; $("submitBtn").textContent = "Đang xử lý...";
+  try {
+    if (mode === "register") {
+      const { data, error } = await client.auth.signUp({
+        email, password, options: { data: { display_name: displayName } }
+      });
+      if (error) throw error;
+      if (data.session) {
+        $("notice").textContent = "Tạo tài khoản thành công.";
+        showUser(data.user);
+      } else {
+        $("notice").textContent = "Đã gửi yêu cầu đăng ký. Hãy mở email để xác nhận tài khoản, sau đó quay lại đăng nhập.";
+        $("error").textContent = "Kiểm tra hộp thư đến và thư rác để xác nhận email.";
+      }
+    } else {
+      const { data, error } = await client.auth.signInWithPassword({ email, password });
+      if (error) throw error;
+      showUser(data.user);
+    }
+  } catch (err) {
+    $("error").textContent = err.message || "Có lỗi xảy ra. Hãy thử lại.";
+  } finally {
+    busy = false; $("submitBtn").disabled = false;
+    $("submitBtn").textContent = mode === "login" ? "Đăng nhập" : "Tạo tài khoản";
+  }
+});
+$("logout").onclick = async () => {
+  const { error } = await client.auth.signOut();
+  if (error) { alert(error.message); return; }
+  $("authForm").reset(); setMode("login"); showUser(null);
+};
+client.auth.onAuthStateChange((_event, session) => showUser(session?.user || null));
+(async () => {
+  const { data } = await client.auth.getSession();
+  showUser(data.session?.user || null);
+})();
+</script>
+</body>
+</html>
